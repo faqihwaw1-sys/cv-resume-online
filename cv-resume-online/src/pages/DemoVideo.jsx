@@ -13,7 +13,7 @@ import CheckCircleIcon from '@mui/icons-material/CheckCircle';
 
 // Ganti dengan ID video YouTube demo Anda
 // (contoh: dari https://www.youtube.com/watch?v=ABC123 maka ID-nya "ABC123")
-const VIDEO_ID = 'M7lc1UVf-VE';
+const VIDEO_ID = 'dvGzpWXbGIo';
 
 const technicalPoints = [
   {
